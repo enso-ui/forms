@@ -1,33 +1,27 @@
 <template>
-    <div class="level is-mobile mb-0">
-        <div class="level-left">
-            <div class="level-item">
-                <p class="title is-6 animate__animated animate__flash">
-                    {{ i18n(actions.destroy.button.message) }}
-                </p>
-            </div>
-        </div>
-        <div class="level-right">
-            <div class="level-item">    
-                <a class="button"
-                    @click="$emit('cancel')">
-                    <span class="is-hidden-mobile">
-                        {{ i18n('Cancel') }}
-                    </span>
-                    <span class="icon">
-                        <fa :icon="faXmark"/>
-                    </span>
-                </a>    
-                <a class="button is-dark ml-2"
-                    @click="$emit('confirm')">
-                    <span class="is-hidden-mobile">
-                        {{ i18n(actions.destroy.button.label) }}
-                    </span>
-                    <span class="icon">
-                        <fa :icon="faCheck"/>
-                    </span>
-                </a>
-            </div>
+    <div class="level is-mobile is-flex-wrap-wrap mb-0">
+        <p class="title is-6 mb-0 animate__animated animate__flash">
+            {{ i18n(actions.destroy.button.message) }}
+        </p>
+        <div class="buttons is-right ml-auto is-gap-1">
+            <a class="button"
+                @click="$emit('cancel')">
+                <span class="is-hidden-mobile">
+                    {{ i18n('Cancel') }}
+                </span>
+                <span class="icon">
+                    <fa :icon="faXmark"/>
+                </span>
+            </a>
+            <a class="button is-dark"
+                @click="$emit('confirm')">
+                <span class="is-hidden-mobile">
+                    {{ i18n(actions.destroy.button.label) }}
+                </span>
+                <span class="icon">
+                    <fa :icon="faCheck"/>
+                </span>
+            </a>
         </div>
     </div>
 </template>

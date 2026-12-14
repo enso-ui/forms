@@ -1,5 +1,11 @@
 # Changelog
 
+## 5.0.1
+
+### Fixed
+
+- Allow long destroy confirmation messages to wrap and keep both actions visible on narrow forms.
+
 ## 5.0.0
 
 ### Changed
