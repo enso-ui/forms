@@ -1,5 +1,11 @@
 # Changelog
 
+## 5.0.3
+
+### Changed
+
+- Support @enso-ui/wysiwyg 4 alongside 3.1 and use version 4 for development.
+
 ## 5.0.2
 
 ### Fixed
