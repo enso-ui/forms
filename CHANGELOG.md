@@ -1,5 +1,11 @@
 # Changelog
 
+## 5.0.2
+
+### Fixed
+
+- Render color inputs in forms using the native color picker.
+
 ## 5.0.1
 
 ### Fixed

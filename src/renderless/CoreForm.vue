@@ -235,7 +235,7 @@ export default {
             switch (field.meta.type) {
             case 'input':
                 switch (field.meta.content) {
-                case 'text': case 'number': case 'email': case 'password': case 'encrypt':
+                case 'text': case 'number': case 'email': case 'color': case 'password': case 'encrypt':
                     return 'input-field';
                 case 'checkbox':
                     return 'checkbox-field';
